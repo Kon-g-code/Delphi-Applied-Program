@@ -1,9 +1,0 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
-<BorlandProject>
-  <Transactions>
-    <Transaction>2026.12.24 23:02:24.966,=C:\Users\Пользователь\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
-    <Transaction>2026.12.24 23:03:23.946,C:\Users\Пользователь\Documents\Embarcadero\Studio\Projects\Delphi_Projects\AppliedProgram\Unit1.pas=C:\Users\Пользователь\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
-    <Transaction>2026.12.24 23:03:23.946,C:\Users\Пользователь\Documents\Embarcadero\Studio\Projects\Delphi_Projects\AppliedProgram\Unit1.dfm=C:\Users\Пользователь\Documents\Embarcadero\Studio\Projects\Unit1.dfm</Transaction>
-    <Transaction>2026.12.24 23:03:29.708,C:\Users\Пользователь\Documents\Embarcadero\Studio\Projects\Delphi_Projects\AppliedProgram\AppliedProgram.dproj=C:\Users\Пользователь\Documents\Embarcadero\Studio\Projects\Project1.dproj</Transaction>
-  </Transactions>
-</BorlandProject>
